@@ -20,7 +20,6 @@
       <button data-view="home" class="active">Home</button>
       <button data-view="upload">Upload</button>
       <button data-view="history">👤 History</button>
-      <button data-view="about">How it works</button>
       <button data-view="safety">Safety</button>
     </nav>
     <div class="lang-pill" id="lang-pill">
@@ -41,7 +40,6 @@
         <p class="lede">Upload a laboratory report and MediExplain AI reads it, checks each result against the reference range printed on your own report, and explains it in plain English, Marathi, or Hindi — with a voice you can just listen to.</p>
         <div class="cta-row">
           <button class="btn btn-primary" data-goto="upload">Upload a report</button>
-          <button class="btn btn-ghost" data-goto="about">See how it works</button>
         </div>
         <div class="safety-line">
           <span>⚕</span>
@@ -58,13 +56,6 @@
         </div>
         <div class="transform-note">Live example — cycles through your selected languages.</div>
       </div>
-    </div>
-
-    <div class="steps-row">
-      <div class="step"><div class="num">01</div><h3>Scan</h3><p>OCR reads the text straight off your uploaded report.</p></div>
-      <div class="step"><div class="num">02</div><h3>Compare</h3><p>Each value is checked against the range printed on that same report.</p></div>
-      <div class="step"><div class="num">03</div><h3>Explain</h3><p>A short, plain-language explanation — never a diagnosis.</p></div>
-      <div class="step"><div class="num">04</div><h3>Speak</h3><p>Listen to the explanation in your chosen language.</p></div>
     </div>
   </section>
 
@@ -130,20 +121,6 @@
   <!-- COMPARISON -->
   <section class="view" id="view-comparison">
     <div id="comparison-holder"></div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="view" id="view-about">
-    <div class="prose">
-      <h2>How MediExplain AI works</h2>
-      <p>Every step stays close to what your report already says. Nothing is invented, and nothing is diagnosed.</p>
-    </div>
-    <div class="about-grid">
-      <div class="about-card"><div class="num">01</div><h3>Optical character recognition</h3><p>Tesseract/EasyOCR, with OpenCV image cleanup first, reads the text on your scanned or photographed report.</p></div>
-      <div class="about-card"><div class="num">02</div><h3>Data extraction</h3><p>A fast text-parsing routine finds each test's name, value, unit, and the reference range printed alongside it.</p></div>
-      <div class="about-card"><div class="num">03</div><h3>AI explanation</h3><p>Only the extracted numbers are handed to the explanation step — never asked to guess a disease or a treatment.</p></div>
-      <div class="about-card"><div class="num">04</div><h3>Translation &amp; voice</h3><p>The explanation is translated into your chosen language and read aloud through a Listen button.</p></div>
-    </div>
   </section>
 
   <!-- SAFETY -->

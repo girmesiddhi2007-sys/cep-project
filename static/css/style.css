@@ -203,6 +203,7 @@ button, input, select {
 /* --- views / router --- */
 .view { display: none; padding: 48px 0 80px; }
 .view.active { display: block; }
+#view-home.view { padding: 64px 0 84px; }
 
 /* --- hero --- */
 .hero {
@@ -210,7 +211,7 @@ button, input, select {
   grid-template-columns: 1.1fr 1fr;
   gap: 56px;
   align-items: center;
-  padding-top: 12px;
+  padding: 12px 0;
 }
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; gap: 36px; }
@@ -305,31 +306,6 @@ button, input, select {
   font-size: 0.8rem;
   color: var(--stone);
 }
-
-/* --- how it works --- */
-.steps-row {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 0;
-  margin-top: 64px;
-  border-top: 1px solid var(--line);
-  padding-top: 32px;
-  position: relative;
-}
-@media (max-width: 760px) {
-  .steps-row { grid-template-columns: 1fr 1fr; gap: 28px 20px; }
-}
-.step {
-  padding-right: 24px;
-  position: relative;
-}
-.step .num {
-  font-family: var(--font-display);
-  font-size: 1.6rem;
-  color: var(--marigold-deep);
-}
-.step h3 { font-size: 1.02rem; margin-top: 6px; }
-.step p { color: var(--ink-soft); font-size: 0.92rem; margin-top: 6px; }
 
 /* --- upload view --- */
 .panel {
@@ -512,26 +488,10 @@ button, input, select {
 
 .results-actions { display: flex; gap: 12px; margin-top: 24px; flex-wrap: wrap; }
 
-/* --- about / safety views --- */
+/* --- safety view --- */
 .prose { max-width: 68ch; }
 .prose h2 { font-size: 1.6rem; margin-bottom: 8px; }
 .prose p { color: var(--ink-soft); margin: 14px 0; }
-.about-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-  margin-top: 32px;
-}
-@media (max-width: 700px) { .about-grid { grid-template-columns: 1fr; } }
-.about-card {
-  border: 1px solid var(--line);
-  border-radius: var(--radius-md);
-  padding: 20px;
-  background: var(--paper-raised);
-}
-.about-card .num { font-family: var(--font-display); color: var(--marigold-deep); font-size: 1.3rem; }
-.about-card h3 { font-size: 1rem; margin-top: 6px; }
-.about-card p { color: var(--ink-soft); font-size: 0.92rem; margin-top: 6px; }
 
 .safety-list { list-style: none; padding: 0; margin: 20px 0; }
 .safety-list li {
@@ -876,6 +836,16 @@ footer.site-footer {
 }
 .listen-btn.listen-stop:hover {
   background: #ef4444;
+}
+
+/* Loading / Preparing audio state */
+.listen-btn.listen-loading,
+.btn-speech:not(.btn-speech-pause):not(.btn-speech-stop):disabled {
+  background: var(--marigold-tint);
+  color: var(--ink-soft);
+  border: 1px solid var(--line);
+  cursor: wait;
+  opacity: 0.9;
 }
 
 /* Full report speech bar */
